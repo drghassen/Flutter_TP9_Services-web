@@ -1,0 +1,10 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "userId": 1,
+      "title": "Premier post",
+      "body": "Bonjour"
+    }
+  ]
+}
